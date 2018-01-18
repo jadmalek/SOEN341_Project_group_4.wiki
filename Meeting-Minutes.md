@@ -1,22 +1,18 @@
-[Sprint 1](###Sprint-1)
- 
-[Sprint 2](Sprint2) 
+The following will include team meeting dates and summaries of meeting discussions.  
 
-[Sprint 3](Sprint3) 
-
-[Sprint 4](Sprint4) 
-
-[Sprint 5](Sprint5) 
-
-[Sprint 6](##Sprint-6) 
+[Sprint 1](#sprint-1)  
+[Sprint 2 (Release 1)](#sprint-2-release-1)  
+[Sprint 3](#sprint-3)   
+[Sprint 4 (Release 2)](#sprint-4-release-2)   
+[Sprint 5](#sprint-5)     
+[Sprint 6 (Release 3)](#sprint-6-release-3)   
  
 
 ## Sprint 1
-## Sprint 2
+## Sprint 2 (Release 1)
 ## Sprint 3
-## Sprint 4
+## Sprint 4 (Release 2)
 ## Sprint 5
-## Sprint 6
-
+## Sprint 6 (Release 3)
 
 
