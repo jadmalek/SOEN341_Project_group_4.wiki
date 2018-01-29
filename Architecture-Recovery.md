@@ -1,11 +1,20 @@
-The following includes the architecture recovered from the Wikipedia android application. Upon analysis of the code, the team decided that the app/src/main/org/wikipedia subdirectory was critical for said architecture recovery and will be the subject for changes throughout the project.   
+The following includes the architecture recovered from the Wikipedia android application. Upon analysis of the code, the team decided that the app/src/main/org/wikipedia subdirectory was critical for said architecture recovery and will be the subject for changes throughout the project.
+   
+[Class Diagrams](#Class-Diagrams)  
+[Component Diagrams](#Component-Diagrams)  
 
 ## Class Diagrams
 
 Only the class diagrams for the wikipedia/main, wikipedia/feed/onthisday, and wikipedia/notifications subdirectories were constructed as they will be altered for downstream feature implementations.
 
+### main Class Diagram
+![mainClassDiagram](https://imgur.com/GJwVYt0.png)
+
 ### onthisday Class Diagram
 ![OnThisDayClassDiagram](https://i.imgur.com/DAiUVAj.png)
+
+### notifications Class Diagram
+![notificationsClassDiagram](https://imgur.com/ndSlVAd.png)
 
 ## Component Diagrams
 
