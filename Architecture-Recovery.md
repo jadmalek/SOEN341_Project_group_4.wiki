@@ -1,4 +1,4 @@
-The following includes the architecture recovered from the Wikipedia android application. Upon analysis of the code, the team decided that the app/src/main/org/wikipedia subdirectory was critical for said architecture recovery and will be the subject for changes throughout the project.
+The following includes the architecture recovered from the Wikipedia android application. Upon analysis of the code, the team decided that the app/src/main/org/wikipedia subdirectory was critical, would be the basis for architecture recovery, and will be the source for changes made throughout the project.
    
 ### [Class Diagrams](#class-diagrams)
 * [main](#main) 
@@ -16,7 +16,7 @@ The following includes the architecture recovered from the Wikipedia android app
 
 ## Class Diagrams
 
-Only the class diagrams for the wikipedia/main, wikipedia/feed/onthisday, and wikipedia/notifications subdirectories were constructed as they will be altered for downstream feature implementations.
+Only the class diagrams for the wikipedia/main, wikipedia/feed/onthisday, and wikipedia/notifications subdirectories were constructed as the classes therein will be altered for downstream feature implementations.
 
 ### main 
 ![mainClassDiagram](https://imgur.com/GJwVYt0.png)
@@ -29,12 +29,11 @@ Only the class diagrams for the wikipedia/main, wikipedia/feed/onthisday, and wi
 
 ## Component Diagrams
 
-This is a holistic view of the main components within the aforementioned wikipedia subdirectory that the team decided were important to illustrate and are likely to be modified for the implementation of new features.
+The diagram below depicts a holistic view of the main components within the aforementioned wikipedia subdirectory deemed important to illustrate and are likely to be modified in the upcoming sprints.
 ### Overall View of Main Components
-
 ![OverallComponentDiagram](https://imgur.com/5S5hhpP.png)
 
-Of said main components, the individual component diagrams for the notifications, feed/onthisday, settings, bridge, concurrency, media, and util components were constructed and displayed below 
+Of said main components, the individual component diagrams for the notifications, feed/onthisday, settings, bridge, concurrency, media, and util components were drawn and displayed below 
 
 ### notifications Component  
 ![NotificationsComponentDiagram](https://imgur.com/U47Bk4o.png)
