@@ -5,6 +5,7 @@
 ![OnThisDayClassDiagram](https://i.imgur.com/DAiUVAj.png)
 
 ### Notifications Component Diagram
-![Notifications](https://imgur.com/a/2VYBn.png)
+![NotificationsComponentDiagram](https://imgur.com/a/2VYBn.png)
+
 ### Feed/OnThisDay Component Diagram
 ![ComponentDiagram](https://imgur.com/7Dk5ihM.png)
