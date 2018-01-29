@@ -1,45 +1,55 @@
 The following includes the architecture recovered from the Wikipedia android application. Upon analysis of the code, the team decided that the app/src/main/org/wikipedia subdirectory was critical for said architecture recovery and will be the subject for changes throughout the project.
    
-[Class Diagrams](#class-diagrams)  
+### [Class Diagrams](#class-diagrams)
+* [main](#main) 
+* [onthisday](#onthisday) 
+* [notifications](#notifications) 
 
-[Component Diagrams](#component-diagrams)  
+### [Component Diagrams](#component-diagrams)
+* [Overall View of Main Components](#overall-view-of-main-components) 
+* [notifications Component](#notifications-component) 
+* [onthisday Component](#onthisday-component)   
+* [settings Component](#settings-component) 
+* [bridge & concurrency Component](#bridge-&-concurrency-component)
+* [media Component](#media-component) 
+* [util Component](#util-component)
 
 ## Class Diagrams
 
 Only the class diagrams for the wikipedia/main, wikipedia/feed/onthisday, and wikipedia/notifications subdirectories were constructed as they will be altered for downstream feature implementations.
 
-### main Class Diagram
+### main 
 ![mainClassDiagram](https://imgur.com/GJwVYt0.png)
 
-### onthisday Class Diagram
+### onthisday 
 ![OnThisDayClassDiagram](https://i.imgur.com/DAiUVAj.png)
 
-### notifications Class Diagram
+### notifications 
 ![notificationsClassDiagram](https://imgur.com/ndSlVAd.png)
 
 ## Component Diagrams
 
 This is a holistic view of the main components within the aforementioned wikipedia subdirectory that the team decided were important to illustrate and are likely to be modified for the implementation of new features.
-### Component Diagram of Main Components
+### Overall View of Main Components
 
 ![OverallComponentDiagram](https://imgur.com/5S5hhpP.png)
 
 Of said main components, the individual component diagrams for the notifications, feed/onthisday, settings, bridge, concurrency, media, and util components were constructed and displayed below 
 
-### notifications Component Diagram
+### notifications Component  
 ![NotificationsComponentDiagram](https://imgur.com/U47Bk4o.png)
 
-### feed/onthisday Component Diagram
+### onthisday Component
 ![ComponentDiagram](https://imgur.com/7Dk5ihM.png)
 
-### settings Component Diagram
+### settings Component
 ![SettingsComponentDiagram](https://imgur.com/ki5TDuV.png)
 
-### bridge & concurrency Component Diagrams
+### bridge & concurrency Components 
 ![BridgeAndConcurrencyComponentDiagram](https://imgur.com/n4YbZP9.png)
 
-### media Component Diagram
+### media Component
 ![MediaComponentDiagram](https://imgur.com/b4MTeZs.png)
 
-### util Component Diagram
+### util Component
 ![UtilComponentDiagram](https://imgur.com/Tvv5agj.png)
