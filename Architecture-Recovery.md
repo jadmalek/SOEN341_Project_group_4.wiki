@@ -1,7 +1,8 @@
 The following includes the architecture recovered from the Wikipedia android application. Upon analysis of the code, the team decided that the app/src/main/org/wikipedia subdirectory was critical for said architecture recovery and will be the subject for changes throughout the project.
    
-[Class Diagrams](#class-Diagrams)  
-[Component Diagrams](#component-Diagrams)  
+[Class Diagrams](#class-diagrams)  
+
+[Component Diagrams](#component-diagrams)  
 
 ## Class Diagrams
 
