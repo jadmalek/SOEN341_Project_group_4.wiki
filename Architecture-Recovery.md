@@ -9,8 +9,12 @@ Only the class diagrams for the wikipedia/main, wikipedia/feed/onthisday, and wi
 
 ## Component Diagrams
 
+This is a holistic view of the main components within the aforementioned wikipedia subdirectory that the team decided were important to illustrate and are likely to be modified for the implementation of new features.
 ### Component Diagram of Main Components
+
 ![OverallComponentDiagram](https://imgur.com/5S5hhpP.png)
+
+Of said main components, the individual component diagrams for the notifications, feed/onthisday, settings, bridge, concurrency, media, and util components were constructed and displayed below 
 
 ### notifications Component Diagram
 ![NotificationsComponentDiagram](https://imgur.com/U47Bk4o.png)
@@ -23,3 +27,9 @@ Only the class diagrams for the wikipedia/main, wikipedia/feed/onthisday, and wi
 
 ### bridge & concurrency Component Diagrams
 ![BridgeAndConcurrencyComponentDiagram](https://imgur.com/n4YbZP9.png)
+
+### media Component Diagram
+![MediaComponentDiagram](https://imgur.com/b4MTeZs.png)
+
+### util Component Diagram
+![UtilComponentDiagram](https://imgur.com/Tvv5agj.png)
